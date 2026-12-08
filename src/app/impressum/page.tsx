@@ -104,13 +104,7 @@ export default function ImpressumPage() {
               </a>
             </p>
 
-            <h2 className="text-lg md:text-2xl">EU-Streitschlichtung</h2>
-            <p className="text-sm md:text-base">
-              Die Europäische Kommission stellt eine Plattform zur Online-Streitbeilegung (OS) bereit:{" "}
-              <a href="https://ec.europa.eu/consumers/odr" target="_blank" rel="noopener noreferrer" className="text-green-700 hover:underline">
-                https://ec.europa.eu/consumers/odr
-              </a>
-            </p>
+            <h2 className="text-lg md:text-2xl">Teilnahme an Streitbeilegungsverfahren</h2>
             <p className="text-sm md:text-base">
               Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer
               Verbraucherschlichtungsstelle teilzunehmen.
@@ -118,11 +112,7 @@ export default function ImpressumPage() {
 
             <h2 className="text-lg md:text-2xl">Haftung für Inhalte</h2>
             <p className="text-sm md:text-base">
-              Als Diensteanbieter sind wir gemäß § 7 Abs.1 DDG für eigene Inhalte auf diesen Seiten
-              nach den allgemeinen Gesetzen verantwortlich. Nach §§ 8 bis 10 DDG sind wir als
-              Diensteanbieter jedoch nicht verpflichtet, übermittelte oder gespeicherte fremde
-              Informationen zu überwachen oder nach Umständen zu forschen, die auf eine rechtswidrige
-              Tätigkeit hinweisen.
+              Für eigene Inhalte auf diesen Seiten sind wir nach den allgemeinen Gesetzen verantwortlich.
             </p>
 
             <h2 className="text-lg md:text-2xl">Haftung für Links</h2>

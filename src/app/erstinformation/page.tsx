@@ -129,11 +129,7 @@ export default function ErstinformationPage() {
 
               <h2 className="text-lg md:text-2xl">7. Außergerichtliche Streitbeilegung</h2>
               <p className="text-sm md:text-base">
-                Die Europäische Kommission stellt unter{" "}
-                <a href="https://ec.europa.eu/consumers/odr" target="_blank" rel="noopener noreferrer" className="text-green-700 hover:underline">
-                  ec.europa.eu/consumers/odr
-                </a>{" "}
-                eine Plattform zur Online-Streitbeilegung bereit. An einem Streitbeilegungsverfahren vor einer
+                An einem Streitbeilegungsverfahren vor einer
                 Verbraucherschlichtungsstelle nehme ich nicht teil; die o.&nbsp;g. branchenspezifischen
                 Schlichtungsstellen stehen Ihnen jedoch zur Verfügung.
               </p>
